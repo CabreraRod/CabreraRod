@@ -2,7 +2,7 @@
 
 Backend engineer from Mendoza, Argentina. I build services that keep working when things fail.
 
-Previously at **Mercado Libre** (2021–2025): Mercado Crédito (Java/Python: notifications, credit scoring, Open Finance), then Messaging (Java/Go).
+Previously at **Mercado Libre** (2021–2025): Mercado Crédito (Java/Python/Go: notifications, credit scoring, Open Finance).
 
 **Stack:** Go · Java / Spring Boot · Python · PostgreSQL · Kafka · Docker · OpenTelemetry · Prometheus / Grafana
 
